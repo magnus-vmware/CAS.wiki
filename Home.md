@@ -1,2 +1,2 @@
-### ## Welcome to Magnus CAS page!
+### Welcome to Magnus CAS page!
 
